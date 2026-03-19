@@ -1,0 +1,348 @@
+{
+    "Math_00000000ce4604a0000000000000000000000001": {
+        "contracts": [
+            {
+                "address": "00000000ce4604a0000000000000000000000001",
+                "allMethods": [
+                    {
+                        "contractName": "Math",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "add",
+                        "notpayable": true,
+                        "originalFile": "src/MathAdd.sol",
+                        "paramNames": [
+                            "x",
+                            "y"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "771602f7",
+                        "sourceBytes": {
+                            "begin": 79,
+                            "size": 94
+                        },
+                        "stateMutability": "pure",
+                        "visibility": "public",
+                        "vyper_metadata": null
+                    },
+                    {
+                        "contractName": "Math",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "divide",
+                        "notpayable": true,
+                        "originalFile": "src/MathAdd.sol",
+                        "paramNames": [
+                            "x",
+                            "y"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "f88e9fbf",
+                        "sourceBytes": {
+                            "begin": 179,
+                            "size": 97
+                        },
+                        "stateMutability": "pure",
+                        "visibility": "public",
+                        "vyper_metadata": null
+                    }
+                ],
+                "bytecode": "608060405234801561000f575f80fd5b5060043610610034575f3560e01c8063771602f714610038578063f88e9fbf14610068575b5f80fd5b610052600480360381019061004d919061021f565b610098565b60405161005f919061026c565b60405180910390f35b610082600480360381019061007d919061021f565b610140565b60405161008f919061026c565b60405180910390f35b5f64f196e500017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0001000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0001600152818361013891906102b2565b905092915050565b5f64f196e500007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0000000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000060015281836101e09190610312565b905092915050565b5f80fd5b5f819050919050565b6101fe816101ec565b8114610208575f80fd5b50565b5f81359050610219816101f5565b92915050565b5f8060408385031215610235576102346101e8565b5b5f6102428582860161020b565b92505060206102538582860161020b565b9150509250929050565b610266816101ec565b82525050565b5f60208201905061027f5f83018461025d565b92915050565b7f4e487b71000000000000000000000000000000000000000000000000000000005f52601160045260245ffd5b5f6102bc826101ec565b91506102c7836101ec565b92508282019050808211156102df576102de610285565b5b92915050565b7f4e487b71000000000000000000000000000000000000000000000000000000005f52601260045260245ffd5b5f61031c826101ec565b9150610327836101ec565b925082610337576103366102e5565b5b82820490509291505056fea2646970667358221220dae0f93a4e0b637c89cc5d8f3c50f5473bf2f7655463eb5c4b0d15d20d27f43d64736f6c63430008190033",
+                "compilerName": "solc",
+                "compilerParameters": {
+                    "optimizerOn": false,
+                    "optimizerRuns": null,
+                    "type": "SolcParameters",
+                    "viaIR": false
+                },
+                "compilerVersion": "0.8.25",
+                "constructorBytecode": "6080604052348015600e575f80fd5b506103788061001c5f395ff3fe608060405234801561000f575f80fd5b5060043610610034575f3560e01c8063771602f714610038578063f88e9fbf14610068575b5f80fd5b610052600480360381019061004d919061021f565b610098565b60405161005f919061026c565b60405180910390f35b610082600480360381019061007d919061021f565b610140565b60405161008f919061026c565b60405180910390f35b5f64f196e500017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0001000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0001600152818361013891906102b2565b905092915050565b5f64f196e500007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0000000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000060015281836101e09190610312565b905092915050565b5f80fd5b5f819050919050565b6101fe816101ec565b8114610208575f80fd5b50565b5f81359050610219816101f5565b92915050565b5f8060408385031215610235576102346101e8565b5b5f6102428582860161020b565b92505060206102538582860161020b565b9150509250929050565b610266816101ec565b82525050565b5f60208201905061027f5f83018461025d565b92915050565b7f4e487b71000000000000000000000000000000000000000000000000000000005f52601160045260245ffd5b5f6102bc826101ec565b91506102c7836101ec565b92508282019050808211156102df576102de610285565b5b92915050565b7f4e487b71000000000000000000000000000000000000000000000000000000005f52601260045260245ffd5b5f61031c826101ec565b9150610327836101ec565b925082610337576103366102e5565b5b82820490509291505056fea2646970667358221220dae0f93a4e0b637c89cc5d8f3c50f5473bf2f7655463eb5c4b0d15d20d27f43d64736f6c63430008190033",
+                "constructorSrcmap": "58:924:0:-:0;;;;;;;;;;;;;;;;;;;",
+                "extensionContracts": [],
+                "file": "src/MathAdd.sol",
+                "immutables": [],
+                "internalFuncs": [],
+                "internalFunctionHarnesses": {},
+                "internalFunctionStarts": [
+                    320,
+                    645,
+                    741,
+                    488,
+                    523,
+                    620,
+                    492,
+                    690,
+                    786,
+                    501,
+                    152,
+                    605,
+                    543
+                ],
+                "internalFunctions": {
+                    "0xf196e50000": {
+                        "canonicalId": "src/MathAdd.sol|Math",
+                        "declaringContract": "Math",
+                        "method": {
+                            "contractName": "Math",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "divide",
+                            "notpayable": true,
+                            "originalFile": "src/MathAdd.sol",
+                            "paramNames": [
+                                "x",
+                                "y"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "f88e9fbf",
+                            "sourceBytes": {
+                                "begin": 179,
+                                "size": 97
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "public",
+                            "vyper_metadata": null
+                        }
+                    },
+                    "0xf196e50001": {
+                        "canonicalId": "src/MathAdd.sol|Math",
+                        "declaringContract": "Math",
+                        "method": {
+                            "contractName": "Math",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "add",
+                            "notpayable": true,
+                            "originalFile": "src/MathAdd.sol",
+                            "paramNames": [
+                                "x",
+                                "y"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "771602f7",
+                            "sourceBytes": {
+                                "begin": 79,
+                                "size": 94
+                            },
+                            "stateMutability": "pure",
+                            "visibility": "public",
+                            "vyper_metadata": null
+                        }
+                    }
+                },
+                "is_static_address": false,
+                "lang": "Solidity",
+                "localAssignments": {},
+                "methods": [
+                    {
+                        "contractName": "Math",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "divide",
+                        "notpayable": true,
+                        "originalFile": "src/MathAdd.sol",
+                        "paramNames": [
+                            "x",
+                            "y"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "f88e9fbf",
+                        "sourceBytes": {
+                            "begin": 179,
+                            "size": 97
+                        },
+                        "stateMutability": "pure",
+                        "visibility": "public",
+                        "vyper_metadata": null
+                    },
+                    {
+                        "contractName": "Math",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "add",
+                        "notpayable": true,
+                        "originalFile": "src/MathAdd.sol",
+                        "paramNames": [
+                            "x",
+                            "y"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "771602f7",
+                        "sourceBytes": {
+                            "begin": 79,
+                            "size": 94
+                        },
+                        "stateMutability": "pure",
+                        "visibility": "public",
+                        "vyper_metadata": null
+                    }
+                ],
+                "name": "Math",
+                "original_file": "src/MathAdd.sol",
+                "solidityTypes": [],
+                "sourceBytes": {
+                    "begin": 58,
+                    "size": 220
+                },
+                "srcmap": "58:924:0:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;79:446;;;;;;;;;;;;;:::i;:::-;;:::i;:::-;;;;;;;:::i;:::-;;;;;;;;531:449;;;;;;;;;;;;;:::i;:::-;;:::i;:::-;;;;;;;:::i;:::-;;;;;;;;79:446;135:7;247:13;179:66;172:89;337:1;269:66;262:77;415:1;347:66;340:77;493:1;425:66;418:77;517:1;513;:5;;;;:::i;:::-;506:12;;79:446;;;;:::o;531:449::-;590:7;702:13;634:66;627:89;792:1;724:66;717:77;870:1;802:66;795:77;948:1;880:66;873:77;972:1;968;:5;;;;:::i;:::-;961:12;;531:449;;;;:::o;88:117:1:-;197:1;194;187:12;334:77;371:7;400:5;389:16;;334:77;;;:::o;417:122::-;490:24;508:5;490:24;:::i;:::-;483:5;480:35;470:63;;529:1;526;519:12;470:63;417:122;:::o;545:139::-;591:5;629:6;616:20;607:29;;645:33;672:5;645:33;:::i;:::-;545:139;;;;:::o;690:474::-;758:6;766;815:2;803:9;794:7;790:23;786:32;783:119;;;821:79;;:::i;:::-;783:119;941:1;966:53;1011:7;1002:6;991:9;987:22;966:53;:::i;:::-;956:63;;912:117;1068:2;1094:53;1139:7;1130:6;1119:9;1115:22;1094:53;:::i;:::-;1084:63;;1039:118;690:474;;;;;:::o;1170:118::-;1257:24;1275:5;1257:24;:::i;:::-;1252:3;1245:37;1170:118;;:::o;1294:222::-;1387:4;1425:2;1414:9;1410:18;1402:26;;1438:71;1506:1;1495:9;1491:17;1482:6;1438:71;:::i;:::-;1294:222;;;;:::o;1522:180::-;1570:77;1567:1;1560:88;1667:4;1664:1;1657:15;1691:4;1688:1;1681:15;1708:191;1748:3;1767:20;1785:1;1767:20;:::i;:::-;1762:25;;1801:20;1819:1;1801:20;:::i;:::-;1796:25;;1844:1;1841;1837:9;1830:16;;1865:3;1862:1;1859:10;1856:36;;;1872:18;;:::i;:::-;1856:36;1708:191;;;;:::o;1905:180::-;1953:77;1950:1;1943:88;2050:4;2047:1;2040:15;2074:4;2071:1;2064:15;2091:185;2131:1;2148:20;2166:1;2148:20;:::i;:::-;2143:25;;2182:20;2200:1;2182:20;:::i;:::-;2177:25;;2221:1;2211:35;;2226:18;;:::i;:::-;2211:35;2268:1;2265;2261:9;2256:14;;2091:185;;;;:::o",
+                "storageLayout": {
+                    "storage": [],
+                    "types": null
+                },
+                "transientStorageLayout": null,
+                "varmap": ""
+            }
+        ],
+        "legacyStructLinking": {},
+        "library_addresses": [],
+        "origSourceDir": ".pre_autofinders.0",
+        "primary_contract": "Math",
+        "primary_contract_address": "00000000ce4604a0000000000000000000000001",
+        "prototypeFor": [],
+        "sdc_name": "MathAdd.sol_0",
+        "sourceDir": ".post_autofinders.0",
+        "srclist": {
+            "0": "src/MathAdd.sol"
+        },
+        "state": {},
+        "structLinkingInfo": {}
+    }
+}
