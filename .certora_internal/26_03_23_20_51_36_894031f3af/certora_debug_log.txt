@@ -1,0 +1,71 @@
+Saving last configuration file to .certora_internal/26_03_23_20_51_36_894031f3af/run.conf
+There is no TAC file. Going to script CertoraProver/certoraBuild.py to main_with_args()
+main build cache key computed based on {'files': ['certora/harness/Ownable.sol:FirstHarness'], 'package_version_for_build_cache': 'certora-cli 8.8.1', 'packages': ['forge-std/=lib/forge-std/src', 'forge-std/src/=lib/forge-std/src'], 'packages_path': 'node_modules', 'solc': 'solc', 'solc_allow_path': '.', 'test_condition': 'True'}
+Creating dir /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_23_20_51_36_894031f3af/.certora_config
+In /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/specs/Ownable.spec, found the imports: []
+copying spec file /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/specs/Ownable.spec to /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources/.0_Ownable.spec.spec
+writing /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_23_20_51_36_894031f3af/.certora_verify.json
+
+building file certora/harness/Ownable.sol
+Running cmd solc --version
+stdout, stderr = .certora_internal/26_03_23_20_51_36_894031f3af/.certora_config/version_check_solc.stdout, .certora_internal/26_03_23_20_51_36_894031f3af/.certora_config/version_check_solc.stderr
+Exitcode 0
+Solc run solc --version time: 0.1387
+Running cmd solc -o ".certora_internal/26_03_23_20_51_36_894031f3af/.certora_config/Ownable.sol_0/" --overwrite --allow-paths ".",.,"lib/forge-std/src/","lib/forge-std/src/" --standard-json
+stdout, stderr = .certora_internal/26_03_23_20_51_36_894031f3af/.certora_config/Ownable.sol_0.standard.stdout.json, .certora_internal/26_03_23_20_51_36_894031f3af/.certora_config/Ownable.sol_0.standard.stderr.json
+Exitcode 0
+Solc run solc -o ".certora_internal/26_03_23_20_51_36_894031f3af/.certora_config/Ownable.sol_0/" --overwrite --allow-paths ".",.,"lib/forge-std/src/","lib/forge-std/src/" --standard-json time: 0.1693
+reading standard json data from .certora_internal/26_03_23_20_51_36_894031f3af/.certora_config/Ownable.sol_0.standard.stdout.json
+collecting worklist for /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/harness/Ownable.sol
+Processing dependencies from file /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/harness/Ownable.sol
+available keys: dict_keys(['/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/harness/Ownable.sol', 'src/Ownable.sol'])
+Adding a base contract link ref /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/src/Ownable.sol to worklist
+Processing dependencies from file /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/src/Ownable.sol
+available keys: dict_keys(['/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/harness/Ownable.sol', 'src/Ownable.sol'])
+Contracts in Ownable.sol_0 (file certora/harness/Ownable.sol): ['FirstHarness']
+Contracts with their chosen addresses: [(274184521717934524641157099916833587200, '/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/harness/Ownable.sol:FirstHarness'), (274184521717934524641157099916833587201, 'src/Ownable.sol:Ownable')]
+Report source list={0: '/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/harness/Ownable.sol', 1: 'src/Ownable.sol'}
+Finding report source file, abs path /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/harness/Ownable.sol relative to /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver
+Working on contract FirstHarness
+Working on contract FirstHarness
+Working on contract Ownable
+Working on contract Ownable
+For contracts of primary FirstHarness
+finding primary contract address of /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/harness/Ownable.sol:FirstHarness in [(274184521717934524641157099916833587200, '/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/harness/Ownable.sol:FirstHarness'), (274184521717934524641157099916833587201, 'src/Ownable.sol:Ownable')]
+Contracts in SDC Ownable.sol_0: ['FirstHarness', 'Ownable']
+Building source tree
+Copying /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/harness/Ownable.sol to .certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources/certora/harness/Ownable.sol
+Copying /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/specs/Ownable.spec to .certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources/certora/specs/Ownable.spec
+Copying /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/conf/Ownable.conf to .certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources/certora/conf/Ownable.conf
+Copying /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/foundry.toml to .certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources/foundry.toml
+Copying /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/src/Ownable.sol to .certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources/src/Ownable.sol
+Report source list={0: 'certora/harness/Ownable.sol', 1: 'src/Ownable.sol'}
+Backing up current .certora_sources to .certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources/.pre_autofinders.0
+Running cmd solc -o ".certora_internal/26_03_23_20_51_36_894031f3af/.certora_config/Ownable.sol_0/" --overwrite --allow-paths "/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources",.,"lib/forge-std/src/","lib/forge-std/src/" --standard-json
+stdout, stderr = .certora_internal/26_03_23_20_51_36_894031f3af/.certora_config/Ownable.sol_0.standard.stdout.json, .certora_internal/26_03_23_20_51_36_894031f3af/.certora_config/Ownable.sol_0.standard.stderr.json
+Exitcode 0
+Solc run solc -o ".certora_internal/26_03_23_20_51_36_894031f3af/.certora_config/Ownable.sol_0/" --overwrite --allow-paths "/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources",.,"lib/forge-std/src/","lib/forge-std/src/" --standard-json time: 0.1619
+reading standard json data from .certora_internal/26_03_23_20_51_36_894031f3af/.certora_config/Ownable.sol_0.standard.stdout.json
+collecting worklist for /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources/certora/harness/Ownable.sol
+Processing dependencies from file /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources/certora/harness/Ownable.sol
+available keys: dict_keys(['/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources/certora/harness/Ownable.sol', 'src/Ownable.sol'])
+Adding a base contract link ref /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/src/Ownable.sol to worklist
+Processing dependencies from file /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/src/Ownable.sol
+available keys: dict_keys(['/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources/certora/harness/Ownable.sol', 'src/Ownable.sol'])
+Contracts in Ownable.sol_0 (file .certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources/certora/harness/Ownable.sol): ['FirstHarness']
+Contracts with their chosen addresses: [(274184521717934524641157099916833587202, '/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources/certora/harness/Ownable.sol:FirstHarness'), (274184521717934524641157099916833587203, 'src/Ownable.sol:Ownable')]
+Report source list={0: 'certora/harness/Ownable.sol', 1: 'src/Ownable.sol'}
+Finding report source file, abs path /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources/certora/harness/Ownable.sol relative to .certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources
+Working on contract FirstHarness
+Working on contract FirstHarness
+Working on contract Ownable
+Working on contract Ownable
+For contracts of primary FirstHarness
+finding primary contract address of /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources/certora/harness/Ownable.sol:FirstHarness in [(274184521717934524641157099916833587202, '/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources/certora/harness/Ownable.sol:FirstHarness'), (274184521717934524641157099916833587203, 'src/Ownable.sol:Ownable')]
+Contracts in SDC Ownable.sol_0: ['FirstHarness', 'Ownable']
+Backing up instrumented .certora_sources to .certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources/.post_autofinders.0
+Rolling back .certora_sources to .certora_internal/26_03_23_20_51_36_894031f3af/.certora_sources/.pre_autofinders.0 version
+Libraries to add = []
+writing file /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_23_20_51_36_894031f3af/.certora_build.json
+writing file /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_23_20_51_36_894031f3af/.certora_build_output_props.json
+writing /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_23_20_51_36_894031f3af/.certora_verify.json

@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "Nonces",
+    "specfile": "certora/specs/Nonces.spec",
+    "specfileOrigRelpath": "certora/specs/Nonces.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

@@ -6,11 +6,9 @@ import {Test} from "forge-std/Test.sol";
 
 contract TestMath is Test {
     Math math = new Math();
-    function setUp() public{
+    function setUp() public {}
 
-    }
-
-    function test_mathEquationIsRight() public{
+    function test_mathEquationIsRight() public {
         assert(math.eqn(2, 6) == true);
     }
 }

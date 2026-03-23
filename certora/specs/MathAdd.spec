@@ -4,6 +4,7 @@ methods {
     function average(uint256 x, uint256 y) external returns (uint256) envfree;
     function flawedCeilDiv(uint256 n, uint256 d) external returns (uint256) envfree;
     function unsafeDivUp(uint256 x, uint256 y) external returns (uint256) envfree;
+    function max(uint256 x, uint256 y) external returns (uint256) envfree;
 }
 
 rule check_add_should_return_true(uint x, uint y){
@@ -96,3 +97,100 @@ rule unsafeDivUp_noOverflow() {
     assert result == expected;
 }
 
+rule check_add_revert_and_not_revert(uint x, uint y){
+    uint z;
+    
+    // action
+    if(x + y > max_uint256){
+        //case revert because overflow
+        z = add@withrevert(x,y);
+        assert lastReverted;
+    }else{
+        // case not overflow
+        z = add@withrevert(x,y);
+        assert !lastReverted;
+        assert x + y == z;
+    }
+}
+
+rule check_add_revert_and_not_revert_with_mathint(uint x, uint y){
+    mathint z = x + y;
+    
+    // action
+    if(z > max_uint256){
+        //case revert because overflow
+        add@withrevert(x,y);
+        assert lastReverted;
+    }else{
+        // case not overflow
+        mathint result = add@withrevert(x,y);
+        assert !lastReverted;
+        assert result == z;
+    }
+}
+
+rule check_returned_max_is_right(uint x, uint y){
+    mathint expectedResult;
+    
+    if(x >= y){
+        expectedResult = x;
+    }else{
+        expectedResult = y;
+    }
+
+    mathint realizeResult = max@withrevert(x,y);
+    assert !lastReverted;
+    assert realizeResult == expectedResult;
+}
+
+
+rule mulDivUp_roundOrRevert() {
+    uint256 x;
+    uint256 y;
+    uint256 denominator;
+
+    if (denominator == 0) { // catches revert condition: if denominator is zero 
+        mulDivUp@withrevert(x, y, denominator); 
+        assert lastReverted;
+    }
+    else if (x * y > max_uint256) { // catches revert condition: multiplication overflows a max_uint256 value
+        mulDivUp@withrevert(x, y, denominator);
+        assert lastReverted;
+    } 
+    else { // catches all non-revert conditions
+        if (x * y % denominator == 0) { // if there's no remainder after x * y and denominator division
+            mathint result = mulDivUp@withrevert(x, y, denominator);
+            
+            assert !lastReverted;
+            assert result == x * y / denominator;
+        } 
+        else { // if there's a remainder after x * y and denominator division
+            mathint result = mulDivUp@withrevert(x, y, denominator); 
+            
+            assert !lastReverted;
+            assert result == (x * y / denominator) + 1;
+        }
+    }
+}
+
+rule mulDivUp_roundOrRevert_optimized() {
+    uint256 x;
+    uint256 y;
+    uint256 denominator;
+
+    mathint result = mulDivUp@withrevert(x, y, denominator);
+
+    if (denominator == 0 || x * y > max_uint256) {
+        assert lastReverted;
+    } 
+    else {
+        if (x * y % denominator == 0) {
+            assert !lastReverted;
+            assert result == x * y / denominator;
+        } 
+        else {
+            assert !lastReverted;
+            assert result == (x * y / denominator) + 1;
+        }
+    }
+}

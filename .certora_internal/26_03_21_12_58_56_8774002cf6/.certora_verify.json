@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "MathMulDivUp",
+    "specfile": "/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/specs/MathMulDivUp.spec",
+    "specfileOrigRelpath": "certora/specs/MathMulDivUp.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

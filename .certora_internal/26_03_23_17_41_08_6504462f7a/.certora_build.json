@@ -1,0 +1,481 @@
+{
+    "Nonces_00000000ce4604a0000000000000000000000001": {
+        "contracts": [
+            {
+                "address": "00000000ce4604a0000000000000000000000001",
+                "allMethods": [
+                    {
+                        "contractName": "Nonces",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "_useCheckedNonce",
+                        "notpayable": true,
+                        "originalFile": "src/Nonces.sol",
+                        "paramNames": [
+                            "owner",
+                            "nonce"
+                        ],
+                        "returns": [],
+                        "sighash": "6f7d9bbb",
+                        "sourceBytes": {
+                            "begin": 412,
+                            "size": 220
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public",
+                        "vyper_metadata": null
+                    },
+                    {
+                        "contractName": "Nonces",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "_useNonce",
+                        "notpayable": true,
+                        "originalFile": "src/Nonces.sol",
+                        "paramNames": [
+                            "owner"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "35d11de3",
+                        "sourceBytes": {
+                            "begin": 265,
+                            "size": 141
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public",
+                        "vyper_metadata": null
+                    },
+                    {
+                        "contractName": "Nonces",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "nonces",
+                        "notpayable": true,
+                        "originalFile": "src/Nonces.sol",
+                        "paramNames": [
+                            "owner"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "7ecebe00",
+                        "sourceBytes": {
+                            "begin": 152,
+                            "size": 107
+                        },
+                        "stateMutability": "view",
+                        "visibility": "public",
+                        "vyper_metadata": null
+                    }
+                ],
+                "bytecode": "608060405234801561000f575f80fd5b506004361061003f575f3560e01c806335d11de3146100435780636f7d9bbb146100735780637ecebe001461008f575b5f80fd5b61005d600480360381019061005891906103e7565b6100bf565b60405161006a919061042a565b60405180910390f35b61008d6004803603810190610088919061046d565b6101a4565b005b6100a960048036038101906100a491906103e7565b6102b1565b6040516100b6919061042a565b60405180910390f35b5f64f196e500017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100005260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100015260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0001000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff00016000525f808373ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff1681526020019081526020015f205f815480929190600101919050559050919050565b64f196e500027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000200005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000200015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0002000552807fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff00026001525f610241836100bf565b9050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff00000001528082146102ac5782816040517f752d88c00000000000000000000000000000000000000000000000000000000081526004016102a39291906104ba565b60405180910390fd5b505050565b5f64f196e500007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000005260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000015260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0000000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff00006000525f808373ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff1681526020019081526020015f20549050919050565b5f80fd5b5f73ffffffffffffffffffffffffffffffffffffffff82169050919050565b5f6103b68261038d565b9050919050565b6103c6816103ac565b81146103d0575f80fd5b50565b5f813590506103e1816103bd565b92915050565b5f602082840312156103fc576103fb610389565b5b5f610409848285016103d3565b91505092915050565b5f819050919050565b61042481610412565b82525050565b5f60208201905061043d5f83018461041b565b92915050565b61044c81610412565b8114610456575f80fd5b50565b5f8135905061046781610443565b92915050565b5f806040838503121561048357610482610389565b5b5f610490858286016103d3565b92505060206104a185828601610459565b9150509250929050565b6104b4816103ac565b82525050565b5f6040820190506104cd5f8301856104ab565b6104da602083018461041b565b939250505056fea26469706673582212200f61309fb1b94a9aafbdbe8446b0082c67bc731a7ea382210ce8bd39d651788264736f6c63430008190033",
+                "compilerName": "solc",
+                "compilerParameters": {
+                    "optimizerOn": false,
+                    "optimizerRuns": null,
+                    "type": "SolcParameters",
+                    "viaIR": false
+                },
+                "compilerVersion": "0.8.25",
+                "constructorBytecode": "6080604052348015600e575f80fd5b506105178061001c5f395ff3fe608060405234801561000f575f80fd5b506004361061003f575f3560e01c806335d11de3146100435780636f7d9bbb146100735780637ecebe001461008f575b5f80fd5b61005d600480360381019061005891906103e7565b6100bf565b60405161006a919061042a565b60405180910390f35b61008d6004803603810190610088919061046d565b6101a4565b005b6100a960048036038101906100a491906103e7565b6102b1565b6040516100b6919061042a565b60405180910390f35b5f64f196e500017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100005260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000100015260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0001000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff00016000525f808373ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff1681526020019081526020015f205f815480929190600101919050559050919050565b64f196e500027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000200005260027fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000200015260097fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0002000552807fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff00026001525f610241836100bf565b9050807fffffff6e4604afefe123321beef1b02fffffffffffffffffffffffff00000001528082146102ac5782816040517f752d88c00000000000000000000000000000000000000000000000000000000081526004016102a39291906104ba565b60405180910390fd5b505050565b5f64f196e500007fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000005260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff000000015260017fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff0000000552817fffffff6e4604afefe123321beef1b01fffffffffffffffffffffffff00006000525f808373ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff1681526020019081526020015f20549050919050565b5f80fd5b5f73ffffffffffffffffffffffffffffffffffffffff82169050919050565b5f6103b68261038d565b9050919050565b6103c6816103ac565b81146103d0575f80fd5b50565b5f813590506103e1816103bd565b92915050565b5f602082840312156103fc576103fb610389565b5b5f610409848285016103d3565b91505092915050565b5f819050919050565b61042481610412565b82525050565b5f60208201905061043d5f83018461041b565b92915050565b61044c81610412565b8114610456575f80fd5b50565b5f8135905061046781610443565b92915050565b5f806040838503121561048357610482610389565b5b5f610490858286016103d3565b92505060206104a185828601610459565b9150509250929050565b6104b4816103ac565b82525050565b5f6040820190506104cd5f8301856104ab565b6104da602083018461041b565b939250505056fea26469706673582212200f61309fb1b94a9aafbdbe8446b0082c67bc731a7ea382210ce8bd39d651788264736f6c63430008190033",
+                "constructorSrcmap": "0:1810:0:-:0;;;;;;;;;;;;;;;;;;;",
+                "extensionContracts": [],
+                "file": "src/Nonces.sol",
+                "immutables": [],
+                "internalFuncs": [],
+                "internalFunctionHarnesses": {},
+                "internalFunctionStarts": [
+                    1091,
+                    420,
+                    999,
+                    905,
+                    1066,
+                    1195,
+                    940,
+                    1133,
+                    909,
+                    689,
+                    1042,
+                    979,
+                    1113,
+                    1210,
+                    1051,
+                    957,
+                    191
+                ],
+                "internalFunctions": {
+                    "0xf196e50000": {
+                        "canonicalId": "src/Nonces.sol|Nonces",
+                        "declaringContract": "Nonces",
+                        "method": {
+                            "contractName": "Nonces",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "nonces",
+                            "notpayable": true,
+                            "originalFile": "src/Nonces.sol",
+                            "paramNames": [
+                                "owner"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "7ecebe00",
+                            "sourceBytes": {
+                                "begin": 152,
+                                "size": 107
+                            },
+                            "stateMutability": "view",
+                            "visibility": "public",
+                            "vyper_metadata": null
+                        }
+                    },
+                    "0xf196e50001": {
+                        "canonicalId": "src/Nonces.sol|Nonces",
+                        "declaringContract": "Nonces",
+                        "method": {
+                            "contractName": "Nonces",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "_useNonce",
+                            "notpayable": true,
+                            "originalFile": "src/Nonces.sol",
+                            "paramNames": [
+                                "owner"
+                            ],
+                            "returns": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "sighash": "35d11de3",
+                            "sourceBytes": {
+                                "begin": 265,
+                                "size": 141
+                            },
+                            "stateMutability": "nonpayable",
+                            "visibility": "public",
+                            "vyper_metadata": null
+                        }
+                    },
+                    "0xf196e50002": {
+                        "canonicalId": "src/Nonces.sol|Nonces",
+                        "declaringContract": "Nonces",
+                        "method": {
+                            "contractName": "Nonces",
+                            "fullArgs": [
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "address",
+                                        "type": "Primitive"
+                                    }
+                                },
+                                {
+                                    "location": "stack",
+                                    "typeDesc": {
+                                        "primitiveName": "uint256",
+                                        "type": "Primitive"
+                                    }
+                                }
+                            ],
+                            "isLibrary": false,
+                            "name": "_useCheckedNonce",
+                            "notpayable": true,
+                            "originalFile": "src/Nonces.sol",
+                            "paramNames": [
+                                "owner",
+                                "nonce"
+                            ],
+                            "returns": [],
+                            "sighash": "6f7d9bbb",
+                            "sourceBytes": {
+                                "begin": 412,
+                                "size": 220
+                            },
+                            "stateMutability": "nonpayable",
+                            "visibility": "public",
+                            "vyper_metadata": null
+                        }
+                    }
+                },
+                "is_static_address": false,
+                "lang": "Solidity",
+                "localAssignments": {
+                    "1": {
+                        "lhs": "current",
+                        "sourceLoc": {
+                            "begin": "493",
+                            "len": "34",
+                            "source": "0"
+                        }
+                    }
+                },
+                "methods": [
+                    {
+                        "contractName": "Nonces",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "nonces",
+                        "notpayable": true,
+                        "originalFile": "src/Nonces.sol",
+                        "paramNames": [
+                            "owner"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "7ecebe00",
+                        "sourceBytes": {
+                            "begin": 152,
+                            "size": 107
+                        },
+                        "stateMutability": "view",
+                        "visibility": "public",
+                        "vyper_metadata": null
+                    },
+                    {
+                        "contractName": "Nonces",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "_useNonce",
+                        "notpayable": true,
+                        "originalFile": "src/Nonces.sol",
+                        "paramNames": [
+                            "owner"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "35d11de3",
+                        "sourceBytes": {
+                            "begin": 265,
+                            "size": 141
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public",
+                        "vyper_metadata": null
+                    },
+                    {
+                        "contractName": "Nonces",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "_useCheckedNonce",
+                        "notpayable": true,
+                        "originalFile": "src/Nonces.sol",
+                        "paramNames": [
+                            "owner",
+                            "nonce"
+                        ],
+                        "returns": [],
+                        "sighash": "6f7d9bbb",
+                        "sourceBytes": {
+                            "begin": 412,
+                            "size": 220
+                        },
+                        "stateMutability": "nonpayable",
+                        "visibility": "public",
+                        "vyper_metadata": null
+                    }
+                ],
+                "name": "Nonces",
+                "original_file": "src/Nonces.sol",
+                "solidityTypes": [],
+                "sourceBytes": {
+                    "begin": 0,
+                    "size": 634
+                },
+                "srcmap": "0:1810:0:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;621:497;;;;;;;;;;;;;:::i;:::-;;:::i;:::-;;;;;;;:::i;:::-;;;;;;;;1124:684;;;;;;;;;;;;;:::i;:::-;;:::i;:::-;;152:463;;;;;;;;;;;;;:::i;:::-;;:::i;:::-;;;;;;;:::i;:::-;;;;;;;;621:497;679:7;791:13;723:66;716:89;881:1;813:66;806:77;959:1;891:66;884:77;1037:5;969:66;962:81;1085:7;:14;1093:5;1085:14;;;;;;;;;;;;;;;;:16;;;;;;;;;;;;1078:23;;621:497;;;:::o;1124:684::-;1298:13;1230:66;1223:89;1388:1;1320:66;1313:77;1466:1;1398:66;1391:77;1544:5;1476:66;1469:81;1561:15;1579:16;1589:5;1579:9;:16::i;:::-;1561:34;;1695:7;1628:66;1621:82;1726:7;1717:5;:16;1713:89;;1776:5;1783:7;1756:35;;;;;;;;;;;;:::i;:::-;;;;;;;;1713:89;1195:613;1124:684;;:::o;152:463::-;212:7;324:13;256:66;249:89;414:1;346:66;339:77;492:1;424:66;417:77;570:5;502:66;495:81;594:7;:14;602:5;594:14;;;;;;;;;;;;;;;;587:21;;152:463;;;:::o;88:117:1:-;197:1;194;187:12;334:126;371:7;411:42;404:5;400:54;389:65;;334:126;;;:::o;466:96::-;503:7;532:24;550:5;532:24;:::i;:::-;521:35;;466:96;;;:::o;568:122::-;641:24;659:5;641:24;:::i;:::-;634:5;631:35;621:63;;680:1;677;670:12;621:63;568:122;:::o;696:139::-;742:5;780:6;767:20;758:29;;796:33;823:5;796:33;:::i;:::-;696:139;;;;:::o;841:329::-;900:6;949:2;937:9;928:7;924:23;920:32;917:119;;;955:79;;:::i;:::-;917:119;1075:1;1100:53;1145:7;1136:6;1125:9;1121:22;1100:53;:::i;:::-;1090:63;;1046:117;841:329;;;;:::o;1176:77::-;1213:7;1242:5;1231:16;;1176:77;;;:::o;1259:118::-;1346:24;1364:5;1346:24;:::i;:::-;1341:3;1334:37;1259:118;;:::o;1383:222::-;1476:4;1514:2;1503:9;1499:18;1491:26;;1527:71;1595:1;1584:9;1580:17;1571:6;1527:71;:::i;:::-;1383:222;;;;:::o;1611:122::-;1684:24;1702:5;1684:24;:::i;:::-;1677:5;1674:35;1664:63;;1723:1;1720;1713:12;1664:63;1611:122;:::o;1739:139::-;1785:5;1823:6;1810:20;1801:29;;1839:33;1866:5;1839:33;:::i;:::-;1739:139;;;;:::o;1884:474::-;1952:6;1960;2009:2;1997:9;1988:7;1984:23;1980:32;1977:119;;;2015:79;;:::i;:::-;1977:119;2135:1;2160:53;2205:7;2196:6;2185:9;2181:22;2160:53;:::i;:::-;2150:63;;2106:117;2262:2;2288:53;2333:7;2324:6;2313:9;2309:22;2288:53;:::i;:::-;2278:63;;2233:118;1884:474;;;;;:::o;2364:118::-;2451:24;2469:5;2451:24;:::i;:::-;2446:3;2439:37;2364:118;;:::o;2488:332::-;2609:4;2647:2;2636:9;2632:18;2624:26;;2660:71;2728:1;2717:9;2713:17;2704:6;2660:71;:::i;:::-;2741:72;2809:2;2798:9;2794:18;2785:6;2741:72;:::i;:::-;2488:332;;;;;:::o",
+                "storageLayout": {
+                    "storage": [
+                        {
+                            "astId": 10,
+                            "contract": "/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_23_17_41_08_6504462f7a/.certora_sources/src/Nonces.sol:Nonces",
+                            "descriptor": {
+                                "annotations": [
+                                    {
+                                        "numberOfBytes": "32",
+                                        "type": "StorageAnnotation"
+                                    }
+                                ],
+                                "mappingKeyType": {
+                                    "annotations": [
+                                        {
+                                            "numberOfBytes": "20",
+                                            "type": "StorageAnnotation"
+                                        }
+                                    ],
+                                    "primitiveName": "address",
+                                    "type": "Primitive"
+                                },
+                                "mappingValueType": {
+                                    "annotations": [
+                                        {
+                                            "numberOfBytes": "32",
+                                            "type": "StorageAnnotation"
+                                        }
+                                    ],
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                },
+                                "type": "Mapping"
+                            },
+                            "label": "_nonces",
+                            "offset": 0,
+                            "slot": "0",
+                            "type": "t_mapping(t_address,t_uint256)"
+                        }
+                    ],
+                    "types": {
+                        "t_address": {
+                            "encoding": "inplace",
+                            "label": "address",
+                            "numberOfBytes": "20"
+                        },
+                        "t_mapping(t_address,t_uint256)": {
+                            "encoding": "mapping",
+                            "key": "t_address",
+                            "label": "mapping(address => uint256)",
+                            "numberOfBytes": "32",
+                            "value": "t_uint256"
+                        },
+                        "t_uint256": {
+                            "encoding": "inplace",
+                            "label": "uint256",
+                            "numberOfBytes": "32"
+                        }
+                    }
+                },
+                "transientStorageLayout": null,
+                "varmap": ""
+            }
+        ],
+        "legacyStructLinking": {},
+        "library_addresses": [],
+        "origSourceDir": ".pre_autofinders.0",
+        "primary_contract": "Nonces",
+        "primary_contract_address": "00000000ce4604a0000000000000000000000001",
+        "prototypeFor": [],
+        "sdc_name": "Nonces.sol_0",
+        "sourceDir": ".post_autofinders.0",
+        "srclist": {
+            "0": "src/Nonces.sol"
+        },
+        "state": {},
+        "structLinkingInfo": {}
+    }
+}

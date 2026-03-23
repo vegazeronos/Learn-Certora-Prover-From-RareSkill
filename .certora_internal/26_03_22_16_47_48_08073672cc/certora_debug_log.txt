@@ -1,0 +1,65 @@
+Saving last configuration file to .certora_internal/26_03_22_16_47_48_08073672cc/run.conf
+There is no TAC file. Going to script CertoraProver/certoraBuild.py to main_with_args()
+main build cache key computed based on {'files': ['src/MethodProperties.sol:RareToken'], 'package_version_for_build_cache': 'certora-cli 8.8.1', 'packages': ['forge-std/=lib/forge-std/src', 'forge-std/src/=lib/forge-std/src'], 'packages_path': 'node_modules', 'solc': 'solc', 'solc_allow_path': '.', 'test_condition': 'True'}
+Creating dir /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_22_16_47_48_08073672cc/.certora_config
+In /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/specs/MethodProperties.spec, found the imports: []
+copying spec file /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/specs/MethodProperties.spec to /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_22_16_47_48_08073672cc/.certora_sources/.0_MethodProperties.spec.spec
+writing /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_22_16_47_48_08073672cc/.certora_verify.json
+
+building file src/MethodProperties.sol
+Running cmd solc --version
+stdout, stderr = .certora_internal/26_03_22_16_47_48_08073672cc/.certora_config/version_check_solc.stdout, .certora_internal/26_03_22_16_47_48_08073672cc/.certora_config/version_check_solc.stderr
+Exitcode 0
+Solc run solc --version time: 0.1403
+Running cmd solc -o ".certora_internal/26_03_22_16_47_48_08073672cc/.certora_config/MethodProperties.sol_0/" --overwrite --allow-paths ".",.,"lib/forge-std/src/","lib/forge-std/src/" --standard-json
+stdout, stderr = .certora_internal/26_03_22_16_47_48_08073672cc/.certora_config/MethodProperties.sol_0.standard.stdout.json, .certora_internal/26_03_22_16_47_48_08073672cc/.certora_config/MethodProperties.sol_0.standard.stderr.json
+Exitcode 0
+Solc run solc -o ".certora_internal/26_03_22_16_47_48_08073672cc/.certora_config/MethodProperties.sol_0/" --overwrite --allow-paths ".",.,"lib/forge-std/src/","lib/forge-std/src/" --standard-json time: 0.2095
+reading standard json data from .certora_internal/26_03_22_16_47_48_08073672cc/.certora_config/MethodProperties.sol_0.standard.stdout.json
+collecting worklist for /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/src/MethodProperties.sol
+Processing dependencies from file /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/src/MethodProperties.sol
+available keys: dict_keys(['/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/src/MethodProperties.sol'])
+Contracts in MethodProperties.sol_0 (file src/MethodProperties.sol): ['RareToken']
+Contracts with their chosen addresses: [(274184521717934524641157099916833587200, '/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/src/MethodProperties.sol:RareToken')]
+Report source list={0: 'src/MethodProperties.sol'}
+Finding report source file, abs path /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/src/MethodProperties.sol relative to /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver
+Working on contract RareToken
+Working on contract RareToken
+For contracts of primary RareToken
+finding primary contract address of /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/src/MethodProperties.sol:RareToken in [(274184521717934524641157099916833587200, '/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/src/MethodProperties.sol:RareToken')]
+Contracts in SDC MethodProperties.sol_0: ['RareToken']
+Building source tree
+Copying /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/src/MethodProperties.sol to .certora_internal/26_03_22_16_47_48_08073672cc/.certora_sources/src/MethodProperties.sol
+Copying /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/conf/MethodProperties.conf to .certora_internal/26_03_22_16_47_48_08073672cc/.certora_sources/certora/conf/MethodProperties.conf
+Copying /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/specs/MethodProperties.spec to .certora_internal/26_03_22_16_47_48_08073672cc/.certora_sources/certora/specs/MethodProperties.spec
+Copying /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/foundry.toml to .certora_internal/26_03_22_16_47_48_08073672cc/.certora_sources/foundry.toml
+Report source list={0: 'src/MethodProperties.sol'}
+Backing up current .certora_sources to .certora_internal/26_03_22_16_47_48_08073672cc/.certora_sources/.pre_autofinders.0
+Running cmd solc -o ".certora_internal/26_03_22_16_47_48_08073672cc/.certora_config/MethodProperties.sol_0/" --overwrite --allow-paths "/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_22_16_47_48_08073672cc/.certora_sources",.,"lib/forge-std/src/","lib/forge-std/src/" --standard-json
+stdout, stderr = .certora_internal/26_03_22_16_47_48_08073672cc/.certora_config/MethodProperties.sol_0.standard.stdout.json, .certora_internal/26_03_22_16_47_48_08073672cc/.certora_config/MethodProperties.sol_0.standard.stderr.json
+Exitcode 0
+Solc run solc -o ".certora_internal/26_03_22_16_47_48_08073672cc/.certora_config/MethodProperties.sol_0/" --overwrite --allow-paths "/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_22_16_47_48_08073672cc/.certora_sources",.,"lib/forge-std/src/","lib/forge-std/src/" --standard-json time: 0.1911
+reading standard json data from .certora_internal/26_03_22_16_47_48_08073672cc/.certora_config/MethodProperties.sol_0.standard.stdout.json
+collecting worklist for /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_22_16_47_48_08073672cc/.certora_sources/src/MethodProperties.sol
+Processing dependencies from file /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_22_16_47_48_08073672cc/.certora_sources/src/MethodProperties.sol
+available keys: dict_keys(['/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_22_16_47_48_08073672cc/.certora_sources/src/MethodProperties.sol'])
+Contracts in MethodProperties.sol_0 (file .certora_internal/26_03_22_16_47_48_08073672cc/.certora_sources/src/MethodProperties.sol): ['RareToken']
+Contracts with their chosen addresses: [(274184521717934524641157099916833587201, '/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_22_16_47_48_08073672cc/.certora_sources/src/MethodProperties.sol:RareToken')]
+Report source list={0: 'src/MethodProperties.sol'}
+Finding report source file, abs path /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_22_16_47_48_08073672cc/.certora_sources/src/MethodProperties.sol relative to .certora_internal/26_03_22_16_47_48_08073672cc/.certora_sources
+Working on contract RareToken
+Working on contract RareToken
+For contracts of primary RareToken
+finding primary contract address of /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_22_16_47_48_08073672cc/.certora_sources/src/MethodProperties.sol:RareToken in [(274184521717934524641157099916833587201, '/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_22_16_47_48_08073672cc/.certora_sources/src/MethodProperties.sol:RareToken')]
+Contracts in SDC MethodProperties.sol_0: ['RareToken']
+Backing up instrumented .certora_sources to .certora_internal/26_03_22_16_47_48_08073672cc/.certora_sources/.post_autofinders.0
+Rolling back .certora_sources to .certora_internal/26_03_22_16_47_48_08073672cc/.certora_sources/.pre_autofinders.0 version
+Libraries to add = []
+writing file /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_22_16_47_48_08073672cc/.certora_build.json
+writing file /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_22_16_47_48_08073672cc/.certora_build_output_props.json
+writing /Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/.certora_internal/26_03_22_16_47_48_08073672cc/.certora_verify.json
+Failed to run Certora Prover typechecker locally.
+Please check the errors below for problems in the specifications (.spec files) or the prover_args defined in the .conf file.
+[main] ERROR ALWAYS - Found errors in certora/specs/MethodProperties.spec:
+[main] ERROR ALWAYS - Error in spec file (MethodProperties.spec:2:33): could not type expression "totalSupply()", message: Missing environment parameter to non-envfree function RareToken.totalSupply() returns (uint256)
+[main] ERROR ALWAYS - Error in spec file (MethodProperties.spec:6:32): could not type expression "totalSupply()", message: Missing environment parameter to non-envfree function RareToken.totalSupply() returns (uint256)

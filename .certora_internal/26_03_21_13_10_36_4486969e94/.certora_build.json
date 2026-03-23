@@ -1,0 +1,247 @@
+{
+    "ExerciseOne_00000000ce4604a0000000000000000000000001": {
+        "contracts": [
+            {
+                "address": "00000000ce4604a0000000000000000000000001",
+                "allMethods": [
+                    {
+                        "contractName": "ExerciseOne",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "min",
+                        "notpayable": true,
+                        "originalFile": "src/Exercise1.sol",
+                        "paramNames": [
+                            "x",
+                            "y"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "7ae2b5c7",
+                        "sourceBytes": {
+                            "begin": 87,
+                            "size": 198
+                        },
+                        "stateMutability": "pure",
+                        "visibility": "external",
+                        "vyper_metadata": null
+                    },
+                    {
+                        "contractName": "ExerciseOne",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "zeroFloorSub",
+                        "notpayable": true,
+                        "originalFile": "src/Exercise1.sol",
+                        "paramNames": [
+                            "x",
+                            "y"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "b56962c5",
+                        "sourceBytes": {
+                            "begin": 291,
+                            "size": 199
+                        },
+                        "stateMutability": "pure",
+                        "visibility": "external",
+                        "vyper_metadata": null
+                    }
+                ],
+                "bytecode": "608060405234801561000f575f80fd5b5060043610610034575f3560e01c80637ae2b5c714610038578063b56962c514610068575b5f80fd5b610052600480360381019061004d91906100f1565b610098565b60405161005f919061013e565b60405180910390f35b610082600480360381019061007d91906100f1565b6100aa565b60405161008f919061013e565b60405180910390f35b5f828210828418028318905092915050565b5f81830382841102905092915050565b5f80fd5b5f819050919050565b6100d0816100be565b81146100da575f80fd5b50565b5f813590506100eb816100c7565b92915050565b5f8060408385031215610107576101066100ba565b5b5f610114858286016100dd565b9250506020610125858286016100dd565b9150509250929050565b610138816100be565b82525050565b5f6020820190506101515f83018461012f565b9291505056fea2646970667358221220abb801a16ed6ea9ab9dbf027ef9d5a391d9f886a3674a271f17e6ed5f31dfe8b64736f6c63430008190033",
+                "compilerName": "solc",
+                "compilerParameters": {
+                    "optimizerOn": false,
+                    "optimizerRuns": null,
+                    "type": "SolcParameters",
+                    "viaIR": false
+                },
+                "compilerVersion": "0.8.25",
+                "constructorBytecode": "6080604052348015600e575f80fd5b5061018d8061001c5f395ff3fe608060405234801561000f575f80fd5b5060043610610034575f3560e01c80637ae2b5c714610038578063b56962c514610068575b5f80fd5b610052600480360381019061004d91906100f1565b610098565b60405161005f919061013e565b60405180910390f35b610082600480360381019061007d91906100f1565b6100aa565b60405161008f919061013e565b60405180910390f35b5f828210828418028318905092915050565b5f81830382841102905092915050565b5f80fd5b5f819050919050565b6100d0816100be565b81146100da575f80fd5b50565b5f813590506100eb816100c7565b92915050565b5f8060408385031215610107576101066100ba565b5b5f610114858286016100dd565b9250506020610125858286016100dd565b9150509250929050565b610138816100be565b82525050565b5f6020820190506101515f83018461012f565b9291505056fea2646970667358221220abb801a16ed6ea9ab9dbf027ef9d5a391d9f886a3674a271f17e6ed5f31dfe8b64736f6c63430008190033",
+                "constructorSrcmap": "59:434:0:-:0;;;;;;;;;;;;;;;;;;;",
+                "extensionContracts": [],
+                "file": "src/Exercise1.sol",
+                "immutables": [],
+                "internalFuncs": [],
+                "internalFunctionHarnesses": {},
+                "internalFunctionStarts": [
+                    199,
+                    170,
+                    303,
+                    241,
+                    152,
+                    186,
+                    190,
+                    221,
+                    318
+                ],
+                "internalFunctions": {},
+                "is_static_address": false,
+                "lang": "Solidity",
+                "localAssignments": {},
+                "methods": [
+                    {
+                        "contractName": "ExerciseOne",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "zeroFloorSub",
+                        "notpayable": true,
+                        "originalFile": "src/Exercise1.sol",
+                        "paramNames": [
+                            "x",
+                            "y"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "b56962c5",
+                        "sourceBytes": {
+                            "begin": 291,
+                            "size": 199
+                        },
+                        "stateMutability": "pure",
+                        "visibility": "external",
+                        "vyper_metadata": null
+                    },
+                    {
+                        "contractName": "ExerciseOne",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "min",
+                        "notpayable": true,
+                        "originalFile": "src/Exercise1.sol",
+                        "paramNames": [
+                            "x",
+                            "y"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "7ae2b5c7",
+                        "sourceBytes": {
+                            "begin": 87,
+                            "size": 198
+                        },
+                        "stateMutability": "pure",
+                        "visibility": "external",
+                        "vyper_metadata": null
+                    }
+                ],
+                "name": "ExerciseOne",
+                "original_file": "src/Exercise1.sol",
+                "solidityTypes": [],
+                "sourceBytes": {
+                    "begin": 59,
+                    "size": 434
+                },
+                "srcmap": "59:434:0:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;87:198;;;;;;;;;;;;;:::i;:::-;;:::i;:::-;;;;;;;:::i;:::-;;;;;;;;291:199;;;;;;;;;;;;;:::i;:::-;;:::i;:::-;;;;;;;:::i;:::-;;;;;;;;87:198;145:9;265:1;262;259:8;255:1;252;248:9;244:24;241:1;237:32;232:37;;87:198;;;;:::o;291:199::-;358:9;471:1;468;464:9;460:1;457;454:8;450:24;445:29;;291:199;;;;:::o;88:117:1:-;197:1;194;187:12;334:77;371:7;400:5;389:16;;334:77;;;:::o;417:122::-;490:24;508:5;490:24;:::i;:::-;483:5;480:35;470:63;;529:1;526;519:12;470:63;417:122;:::o;545:139::-;591:5;629:6;616:20;607:29;;645:33;672:5;645:33;:::i;:::-;545:139;;;;:::o;690:474::-;758:6;766;815:2;803:9;794:7;790:23;786:32;783:119;;;821:79;;:::i;:::-;783:119;941:1;966:53;1011:7;1002:6;991:9;987:22;966:53;:::i;:::-;956:63;;912:117;1068:2;1094:53;1139:7;1130:6;1119:9;1115:22;1094:53;:::i;:::-;1084:63;;1039:118;690:474;;;;;:::o;1170:118::-;1257:24;1275:5;1257:24;:::i;:::-;1252:3;1245:37;1170:118;;:::o;1294:222::-;1387:4;1425:2;1414:9;1410:18;1402:26;;1438:71;1506:1;1495:9;1491:17;1482:6;1438:71;:::i;:::-;1294:222;;;;:::o",
+                "storageLayout": {
+                    "storage": [],
+                    "types": null
+                },
+                "transientStorageLayout": null,
+                "varmap": ""
+            }
+        ],
+        "legacyStructLinking": {},
+        "library_addresses": [],
+        "origSourceDir": ".pre_autofinders.0",
+        "primary_contract": "ExerciseOne",
+        "primary_contract_address": "00000000ce4604a0000000000000000000000001",
+        "prototypeFor": [],
+        "sdc_name": "Exercise1.sol_0",
+        "sourceDir": ".post_autofinders.0",
+        "srclist": {
+            "0": "src/Exercise1.sol"
+        },
+        "state": {},
+        "structLinkingInfo": {}
+    }
+}

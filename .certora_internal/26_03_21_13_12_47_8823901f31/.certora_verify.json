@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "ExerciseOne",
+    "specfile": "certora/specs/Exercise2.spec",
+    "specfileOrigRelpath": "certora/specs/Exercise2.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

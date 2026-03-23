@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "Nonces",
+    "specfile": "/Users/triady-mac/Documents/Coding/RareSkill-CertoraProver/certora/specs/Nonces.spec",
+    "specfileOrigRelpath": "certora/specs/Nonces.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

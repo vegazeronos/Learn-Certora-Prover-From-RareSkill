@@ -1,0 +1,174 @@
+{
+    "MathMulDivUp_00000000ce4604a0000000000000000000000001": {
+        "contracts": [
+            {
+                "address": "00000000ce4604a0000000000000000000000001",
+                "allMethods": [
+                    {
+                        "contractName": "MathMulDivUp",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "mulDivUp",
+                        "notpayable": true,
+                        "originalFile": "src/MathMulDivUp.sol",
+                        "paramNames": [
+                            "x",
+                            "y",
+                            "denominator"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "12bd6ac0",
+                        "sourceBytes": {
+                            "begin": 143,
+                            "size": 629
+                        },
+                        "stateMutability": "pure",
+                        "visibility": "external",
+                        "vyper_metadata": null
+                    }
+                ],
+                "bytecode": "608060405234801561000f575f80fd5b5060043610610029575f3560e01c806312bd6ac01461002d575b5f80fd5b610047600480360381019061004291906100dd565b61005d565b604051610054919061013c565b60405180910390f35b5f827fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0484118302158202610090575f80fd5b81838502045f8385870206110190509392505050565b5f80fd5b5f819050919050565b6100bc816100aa565b81146100c6575f80fd5b50565b5f813590506100d7816100b3565b92915050565b5f805f606084860312156100f4576100f36100a6565b5b5f610101868287016100c9565b9350506020610112868287016100c9565b9250506040610123868287016100c9565b9150509250925092565b610136816100aa565b82525050565b5f60208201905061014f5f83018461012d565b9291505056fea2646970667358221220a2bea8e8fef33dfa095faed0529ed84c0e45f9c964dc4d79c2e0f1bc4f0f17de64736f6c63430008190033",
+                "compilerName": "solc",
+                "compilerParameters": {
+                    "optimizerOn": false,
+                    "optimizerRuns": null,
+                    "type": "SolcParameters",
+                    "viaIR": false
+                },
+                "compilerVersion": "0.8.25",
+                "constructorBytecode": "6080604052348015600e575f80fd5b5061018b8061001c5f395ff3fe608060405234801561000f575f80fd5b5060043610610029575f3560e01c806312bd6ac01461002d575b5f80fd5b610047600480360381019061004291906100dd565b61005d565b604051610054919061013c565b60405180910390f35b5f827fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0484118302158202610090575f80fd5b81838502045f8385870206110190509392505050565b5f80fd5b5f819050919050565b6100bc816100aa565b81146100c6575f80fd5b50565b5f813590506100d7816100b3565b92915050565b5f805f606084860312156100f4576100f36100a6565b5b5f610101868287016100c9565b9350506020610112868287016100c9565b9250506040610123868287016100c9565b9150509250925092565b610136816100aa565b82525050565b5f60208201905061014f5f83018461012d565b9291505056fea2646970667358221220a2bea8e8fef33dfa095faed0529ed84c0e45f9c964dc4d79c2e0f1bc4f0f17de64736f6c63430008190033",
+                "constructorSrcmap": "59:715:0:-:0;;;;;;;;;;;;;;;;;;;",
+                "extensionContracts": [],
+                "file": "src/MathMulDivUp.sol",
+                "immutables": [],
+                "internalFuncs": [],
+                "internalFunctionHarnesses": {},
+                "internalFunctionStarts": [
+                    166,
+                    201,
+                    170,
+                    301,
+                    179,
+                    93,
+                    316,
+                    221
+                ],
+                "internalFunctions": {},
+                "is_static_address": false,
+                "lang": "Solidity",
+                "localAssignments": {},
+                "methods": [
+                    {
+                        "contractName": "MathMulDivUp",
+                        "fullArgs": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            },
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "isLibrary": false,
+                        "name": "mulDivUp",
+                        "notpayable": true,
+                        "originalFile": "src/MathMulDivUp.sol",
+                        "paramNames": [
+                            "x",
+                            "y",
+                            "denominator"
+                        ],
+                        "returns": [
+                            {
+                                "location": "stack",
+                                "typeDesc": {
+                                    "primitiveName": "uint256",
+                                    "type": "Primitive"
+                                }
+                            }
+                        ],
+                        "sighash": "12bd6ac0",
+                        "sourceBytes": {
+                            "begin": 143,
+                            "size": 629
+                        },
+                        "stateMutability": "pure",
+                        "visibility": "external",
+                        "vyper_metadata": null
+                    }
+                ],
+                "name": "MathMulDivUp",
+                "original_file": "src/MathMulDivUp.sol",
+                "solidityTypes": [],
+                "sourceBytes": {
+                    "begin": 59,
+                    "size": 715
+                },
+                "srcmap": "59:715:0:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;143:629;;;;;;;;;;;;;:::i;:::-;;:::i;:::-;;;;;;;:::i;:::-;;;;;;;;;257:9;462:1;449:11;445:19;442:1;439:26;436:1;432:34;425:42;412:11;408:60;398:116;;498:1;495;488:12;398:116;743:11;739:1;736;732:9;728:27;724:1;710:11;706:1;703;699:9;695:27;692:34;688:68;683:73;;143:629;;;;;:::o;88:117:1:-;197:1;194;187:12;334:77;371:7;400:5;389:16;;334:77;;;:::o;417:122::-;490:24;508:5;490:24;:::i;:::-;483:5;480:35;470:63;;529:1;526;519:12;470:63;417:122;:::o;545:139::-;591:5;629:6;616:20;607:29;;645:33;672:5;645:33;:::i;:::-;545:139;;;;:::o;690:619::-;767:6;775;783;832:2;820:9;811:7;807:23;803:32;800:119;;;838:79;;:::i;:::-;800:119;958:1;983:53;1028:7;1019:6;1008:9;1004:22;983:53;:::i;:::-;973:63;;929:117;1085:2;1111:53;1156:7;1147:6;1136:9;1132:22;1111:53;:::i;:::-;1101:63;;1056:118;1213:2;1239:53;1284:7;1275:6;1264:9;1260:22;1239:53;:::i;:::-;1229:63;;1184:118;690:619;;;;;:::o;1315:118::-;1402:24;1420:5;1402:24;:::i;:::-;1397:3;1390:37;1315:118;;:::o;1439:222::-;1532:4;1570:2;1559:9;1555:18;1547:26;;1583:71;1651:1;1640:9;1636:17;1627:6;1583:71;:::i;:::-;1439:222;;;;:::o",
+                "storageLayout": {
+                    "storage": [],
+                    "types": null
+                },
+                "transientStorageLayout": null,
+                "varmap": ""
+            }
+        ],
+        "legacyStructLinking": {},
+        "library_addresses": [],
+        "origSourceDir": ".pre_autofinders.0",
+        "primary_contract": "MathMulDivUp",
+        "primary_contract_address": "00000000ce4604a0000000000000000000000001",
+        "prototypeFor": [],
+        "sdc_name": "MathMulDivUp.sol_0",
+        "sourceDir": ".post_autofinders.0",
+        "srclist": {
+            "0": "src/MathMulDivUp.sol"
+        },
+        "state": {},
+        "structLinkingInfo": {}
+    }
+}

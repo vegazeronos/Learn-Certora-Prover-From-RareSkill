@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "FirstHarness",
+    "specfile": "certora/specs/Ownable.spec",
+    "specfileOrigRelpath": "certora/specs/Ownable.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}

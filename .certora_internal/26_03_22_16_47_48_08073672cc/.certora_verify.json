@@ -1,0 +1,8 @@
+{
+    "importFilesToOrigRelpaths": {},
+    "primary_contract": "RareToken",
+    "specfile": "certora/specs/MethodProperties.spec",
+    "specfileOrigRelpath": "certora/specs/MethodProperties.spec",
+    "specfilesToImportDecls": {},
+    "type": "spec"
+}
